@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.0.23](https://github.com/monitoring-forge/mackerel-plugin-maxcpu/compare/v0.0.22...v0.0.23) - 2027-01-02
+
+- go: bump golang.org/x/sys from 0.50.0 to 0.51.0 in the golang-x group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-maxcpu/pull/84
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-maxcpu/pull/86
+
 ## [v0.0.22](https://github.com/monitoring-forge/mackerel-plugin-maxcpu/compare/v0.0.21...v0.0.22) - 2026-12-29
 
 - ci: bump Songmu/tagpr from 1.21.4 to 1.22.0 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-maxcpu/pull/75
